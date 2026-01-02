@@ -1,0 +1,9 @@
+name = "reading-platform"
+main = "index.js"
+compatibility_date = "2023-01-01"
+
+[[pages]]
+bucket = "."
+build.command = ""
+build.output_dir = "."
+build.environment = {}
